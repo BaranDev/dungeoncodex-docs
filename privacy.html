@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Dungeon Codex</title>
+  <style>
+    :root {
+      --bg: #0a0708;
+      --surface: #1a1214;
+      --gold: #c4973b;
+      --text: #e8dcc8;
+      --muted: #9b8b78;
+      --border: #3d2e2e;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg); color: var(--text);
+      font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 96px;
+    }
+    h1 {
+      color: var(--gold);
+      font-size: 32px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-weight: 800;
+      margin: 0 0 8px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-style: italic;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-size: 12px;
+      margin-bottom: 32px;
+    }
+    .rule {
+      display: flex; align-items: center; gap: 12px;
+      margin: 32px 0;
+    }
+    .rule::before, .rule::after {
+      content: ""; flex: 1; height: 1px; background: var(--border);
+    }
+    .diamond {
+      width: 6px; height: 6px;
+      background: var(--gold);
+      transform: rotate(45deg);
+    }
+    h2 {
+      color: var(--gold);
+      font-size: 18px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      font-weight: 700;
+    }
+    p, li { font-size: 16px; }
+    a { color: var(--gold); text-decoration: underline; }
+    a:hover { color: var(--text); }
+    code {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 3px;
+      font-size: 13px;
+      color: var(--gold);
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 48px;
+      text-align: center;
+      font-style: italic;
+    }
+    ul { padding-left: 20px; }
+    li { margin: 6px 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Privacy Policy</h1>
+    <div class="subtitle">Dungeon Codex · Mobile App</div>
+    <div class="rule"><span class="diamond"></span></div>
+
+    <p>
+      Dungeon Codex ("we", "us", "the app") is a tabletop role-playing game
+      companion published by <strong>barandev</strong>. This policy explains
+      what data the app collects, why it is collected, how it is stored, and
+      how you can have it deleted.
+    </p>
+    <p>
+      Effective date: 15 April 2026. Latest revision is hosted at the URL
+      shown in your browser address bar.
+    </p>
+
+    <h2>Data we collect</h2>
+    <p>
+      The only personal data the app collects is what you provide when you
+      sign in:
+    </p>
+    <ul>
+      <li><strong>Email address</strong> — required to authenticate your account.</li>
+      <li><strong>Account identifier</strong> — a random user ID issued by our
+        authentication provider.</li>
+      <li><strong>Display name and avatar</strong> — only when you choose to
+        sign in with Google. We use the public profile fields Google returns.</li>
+    </ul>
+    <p>
+      Anything you create in the app (characters, session notes, encounter
+      lists, audio mix presets) is stored under your account so you can access
+      it across devices. None of this data is shared with third parties.
+    </p>
+
+    <h2>Data we do <em>not</em> collect</h2>
+    <ul>
+      <li>No advertising identifiers.</li>
+      <li>No location data.</li>
+      <li>No contacts, calendar, SMS, microphone, or camera access.</li>
+      <li>No analytics or behavioural tracking.</li>
+      <li>No financial information — the app is free and contains no in-app purchases.</li>
+    </ul>
+
+    <h2>Where data is stored</h2>
+    <p>
+      Authentication and stored content live in a managed
+      <a href="https://supabase.com" target="_blank" rel="noopener">Supabase</a>
+      project hosted in the European Union (eu-west-1, Ireland). All traffic
+      between the app and Supabase is encrypted in transit (HTTPS / TLS 1.2+).
+      Stored data is encrypted at rest by the cloud provider.
+    </p>
+
+    <h2>Service providers</h2>
+    <ul>
+      <li><strong>Supabase</strong> — authentication, database, file storage.</li>
+      <li><strong>Google</strong> — only if you choose Sign in with Google.
+        Google's own privacy policy applies to that flow.</li>
+      <li><strong>D&amp;D 5e API</strong> (<code>dnd5eapi.co</code>) — read-only
+        public game data. The app fetches spell, monster and equipment
+        information from this service. No personal data is sent.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>
+      The app is rated for ages 13 and up. We do not knowingly collect
+      personal data from children under 13. If you believe a minor has
+      created an account, contact us so we can remove it.
+    </p>
+
+    <h2>Your rights</h2>
+    <p>
+      You can delete your account and all associated data at any time:
+    </p>
+    <ul>
+      <li>In the app: open <strong>Settings → Account</strong> and choose
+        <strong>Log out</strong>, then email us at the address below to
+        request deletion.</li>
+      <li>By email: send a request from the address linked to your account.</li>
+    </ul>
+    <p>
+      Account deletion is irreversible and removes your authentication record
+      plus all content (characters, sessions, settings) within 30 days.
+    </p>
+
+    <h2>Third-party links</h2>
+    <p>
+      The app may link to external sites (the D&amp;D 5e API, Supabase,
+      open-source asset credits). We are not responsible for the content or
+      privacy practices of those sites.
+    </p>
+
+    <h2>Changes</h2>
+    <p>
+      If this policy changes materially, the new version will appear at this
+      URL with an updated effective date.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions, deletion requests, or complaints:<br/>
+      <a href="mailto:cevdetbaranoral@gmail.com">cevdetbaranoral@gmail.com</a>
+    </p>
+
+    <div class="rule"><span class="diamond"></span></div>
+    <div class="meta">— FIN —</div>
+  </div>
+</body>
+</html>
